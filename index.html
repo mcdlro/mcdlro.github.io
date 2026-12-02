@@ -1,0 +1,2595 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>白鹿哭着说不能再抄了_视频品牌社区_短剧内容站</title>
+  <meta name="description" content="白鹿哭着说不能再抄了，这里是围绕白鹿短剧与视频品牌的内容社区，提供短剧条目、最新动态、深度解析与用户评论，适合追短剧和关注白鹿作品的观众。">
+  <meta name="keywords" content="白鹿短剧,短剧视频,视频品牌,短剧社区,白鹿作品">
+  <style>
+    :root {
+      --color-bg: #f7f5f2;
+      --color-surface: #ffffff;
+      --color-surface-2: #f1ede9;
+      --color-text: #1e1b1a;
+      --color-text-secondary: #5c5653;
+      --color-text-muted: #8b8581;
+      --color-primary: #c23b3b;
+      --color-primary-soft: #f5e6e6;
+      --color-primary-dark: #962d2d;
+      --color-accent: #2f5d7c;
+      --color-accent-soft: #e4edf4;
+      --color-border: #e3ddd8;
+      --color-border-strong: #cfc7c1;
+      --color-tag-bg: #f0ece8;
+      --color-tag-text: #4f4a46;
+      --color-star: #d68a2e;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-pill: 999px;
+      --shadow-sm: 0 1px 3px rgba(30, 27, 26, 0.05);
+      --shadow-md: 0 4px 16px rgba(30, 27, 26, 0.07);
+      --shadow-lg: 0 12px 36px rgba(30, 27, 26, 0.1);
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+      --font-serif: "Songti SC", "Noto Serif SC", "SimSun", serif;
+      --max-width: 1320px;
+      --announcement-h: 38px;
+      --header-h: 64px;
+      --sticky-offset: calc(var(--announcement-h) + var(--header-h));
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--sticky-offset) + 16px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--color-text);
+      background: var(--color-bg);
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--color-primary);
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ---------- 吸顶公告条 ---------- */
+    .announcement {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--announcement-h);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 16px;
+      background: linear-gradient(90deg, var(--color-primary-dark), var(--color-primary));
+      color: #fff;
+      font-size: 13px;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .announcement__badge {
+      flex: none;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.22);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .announcement__text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .announcement__link {
+      flex: none;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ---------- 吸顶页头 ---------- */
+    .header {
+      position: sticky;
+      top: var(--announcement-h);
+      z-index: 90;
+      height: var(--header-h);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header__inner {
+      max-width: var(--max-width);
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: none;
+    }
+
+    .brand__mark {
+      width: 38px;
+      height: 38px;
+      flex: none;
+    }
+
+    .brand__name {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+
+    .brand__name em {
+      font-style: normal;
+      color: var(--color-primary);
+    }
+
+    .header__nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .header__nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .header__nav a {
+      flex: none;
+      padding: 6px 10px;
+      font-size: 13.5px;
+      color: var(--color-text-secondary);
+      border-radius: var(--radius-sm);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .header__nav a:hover {
+      background: var(--color-primary-soft);
+      color: var(--color-primary-dark);
+    }
+
+    .header__search {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      width: 190px;
+      height: 34px;
+      padding: 0 34px 0 12px;
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-pill);
+      background: var(--color-surface-2);
+      font-size: 13px;
+      color: var(--color-text);
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      background: #fff;
+    }
+
+    .search-box button {
+      position: absolute;
+      right: 4px;
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--color-text-muted);
+    }
+
+    .search-box button:hover {
+      color: var(--color-primary);
+    }
+
+    .search-feedback {
+      position: absolute;
+      top: 42px;
+      right: 0;
+      width: 260px;
+      padding: 10px 14px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      font-size: 13px;
+      color: var(--color-text-secondary);
+      display: none;
+      z-index: 50;
+    }
+
+    .search-feedback.is-visible {
+      display: block;
+    }
+
+    .header__cta {
+      height: 34px;
+      padding: 0 16px;
+      border: none;
+      border-radius: var(--radius-pill);
+      background: var(--color-primary);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+
+    .header__cta:hover {
+      background: var(--color-primary-dark);
+    }
+
+    /* ---------- 首屏 ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(1000px 420px at 85% -10%, rgba(194, 59, 59, 0.10), transparent 60%),
+        radial-gradient(800px 400px at 8% 110%, rgba(47, 93, 124, 0.09), transparent 60%),
+        var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .hero__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 56px 24px 60px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      margin-bottom: 18px;
+      border-radius: var(--radius-pill);
+      background: var(--color-primary-soft);
+      color: var(--color-primary-dark);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .hero__eyebrow::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--color-primary);
+    }
+
+    .hero h1 {
+      margin: 0 0 18px;
+      font-family: var(--font-serif);
+      font-size: clamp(30px, 4.2vw, 46px);
+      line-height: 1.22;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 .accent {
+      color: var(--color-primary);
+    }
+
+    .hero__lead {
+      margin: 0 0 26px;
+      max-width: 560px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--color-text-secondary);
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 44px;
+      padding: 0 24px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.15s, background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn--primary {
+      background: var(--color-primary);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(194, 59, 59, 0.28);
+    }
+
+    .btn--primary:hover {
+      background: var(--color-primary-dark);
+      color: #fff;
+    }
+
+    .btn--ghost {
+      background: transparent;
+      color: var(--color-text);
+      border-color: var(--color-border-strong);
+    }
+
+    .btn--ghost:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+    }
+
+    .hero__stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .hero__stat strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      line-height: 1.2;
+      color: var(--color-primary-dark);
+    }
+
+    .hero__stat span {
+      font-size: 12.5px;
+      color: var(--color-text-muted);
+    }
+
+    .hero__visual {
+      position: relative;
+      min-width: 0;
+    }
+
+    .hero__visual-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, #2a2422, #4a3d38);
+      padding: 18px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .hero__visual-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(400px 260px at 80% 10%, rgba(194, 59, 59, 0.35), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero__visual-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius-md);
+    }
+
+    .hero__float-card {
+      position: absolute;
+      right: -14px;
+      bottom: 22px;
+      width: 216px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--color-surface);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--color-border);
+    }
+
+    .hero__float-card strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .hero__float-card span {
+      font-size: 12px;
+      color: var(--color-text-muted);
+    }
+
+    .hero__float-bar {
+      margin-top: 10px;
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background: var(--color-surface-2);
+      overflow: hidden;
+    }
+
+    .hero__float-bar i {
+      display: block;
+      width: 76%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--color-primary), #e08a8a);
+    }
+
+    /* ---------- 主布局：左侧单栏 ---------- */
+    .layout {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+      display: grid;
+      grid-template-columns: 232px minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: calc(var(--sticky-offset) + 20px);
+      max-height: calc(100vh - var(--sticky-offset) - 40px);
+      overflow-y: auto;
+      scrollbar-width: thin;
+    }
+
+    .sidebar__panel {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .sidebar__title {
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+    }
+
+    .channel-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .channel-nav a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--color-text-secondary);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .channel-nav a:hover {
+      background: var(--color-primary-soft);
+      color: var(--color-primary-dark);
+    }
+
+    .channel-nav a .count {
+      font-size: 11.5px;
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sidebar__note {
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--color-text-muted);
+      margin: 0;
+    }
+
+    .sidebar__cat-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cat-tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--color-tag-bg);
+      color: var(--color-tag-text);
+      font-size: 12.5px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .cat-tag:hover {
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    .main {
+      min-width: 0;
+    }
+
+    .section {
+      margin-bottom: 44px;
+      scroll-margin-top: calc(var(--sticky-offset) + 16px);
+    }
+
+    .section__head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .section__title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .section__title .mark {
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      margin-right: 10px;
+      border-radius: 2px;
+      background: var(--color-primary);
+      vertical-align: -3px;
+    }
+
+    .section__sub {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--color-text-muted);
+    }
+
+    .section__more {
+      flex: none;
+      font-size: 13px;
+      color: var(--color-text-muted);
+    }
+
+    .section__more:hover {
+      color: var(--color-primary);
+    }
+
+    /* ---------- 主题概览 ---------- */
+    .overview {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .overview p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--color-text-secondary);
+    }
+
+    .overview p:last-child {
+      margin-bottom: 0;
+    }
+
+    .overview strong {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+
+    /* ---------- 精选卡片 ---------- */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-border-strong);
+    }
+
+    .feature-card__thumb {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--color-surface-2);
+    }
+
+    .feature-card__thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover .feature-card__thumb img {
+      transform: scale(1.04);
+    }
+
+    .feature-card__type {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(30, 27, 26, 0.72);
+      color: #fff;
+      font-size: 11.5px;
+      backdrop-filter: blur(4px);
+    }
+
+    .feature-card__body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .feature-card__title {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .feature-card__title:hover {
+      color: var(--color-primary);
+    }
+
+    .feature-card__desc {
+      margin: 0 0 12px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--color-text-secondary);
+      flex: 1;
+    }
+
+    .feature-card__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .mini-tag {
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--color-tag-bg);
+      color: var(--color-tag-text);
+      font-size: 11.5px;
+    }
+
+    .feature-card__meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--color-border);
+      font-size: 12px;
+      color: var(--color-text-muted);
+    }
+
+    .feature-card__rating {
+      color: var(--color-star);
+      font-weight: 700;
+    }
+
+    /* ---------- 最新更新列表 ---------- */
+    .update-list {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .update-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--color-border);
+      transition: background 0.15s;
+    }
+
+    .update-item:last-child {
+      border-bottom: none;
+    }
+
+    .update-item:hover {
+      background: var(--color-surface-2);
+    }
+
+    .update-item__time {
+      flex: none;
+      width: 74px;
+      font-size: 12px;
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+      padding-top: 2px;
+    }
+
+    .update-item__content {
+      min-width: 0;
+    }
+
+    .update-item__title {
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+
+    .update-item__title:hover {
+      color: var(--color-primary);
+    }
+
+    .update-item__desc {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--color-text-secondary);
+    }
+
+    /* ---------- 分类入口 ---------- */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .category-card {
+      display: block;
+      padding: 18px 16px;
+      border-radius: var(--radius-md);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+    }
+
+    .category-card:hover {
+      border-color: var(--color-primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-card__name {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .category-card__desc {
+      display: block;
+      font-size: 12.5px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+
+    .category-card__count {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: var(--color-primary-dark);
+      background: var(--color-primary-soft);
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+    }
+
+    /* ---------- 深度正文 ---------- */
+    .article {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 30px 34px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .article h3 {
+      margin: 30px 0 12px;
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+
+    .article h3:first-child {
+      margin-top: 0;
+    }
+
+    .article p {
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      line-height: 1.9;
+      color: var(--color-text-secondary);
+    }
+
+    .article ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      color: var(--color-text-secondary);
+      font-size: 14.5px;
+      line-height: 1.9;
+    }
+
+    .article li {
+      margin-bottom: 6px;
+    }
+
+    .article strong {
+      color: var(--color-text);
+    }
+
+    .article .quote {
+      margin: 20px 0;
+      padding: 16px 20px;
+      border-left: 3px solid var(--color-primary);
+      background: var(--color-primary-soft);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      font-size: 14px;
+      color: var(--color-primary-dark);
+      font-style: normal;
+    }
+
+    /* ---------- 体验指南步骤 ---------- */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      counter-reset: step;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 20px 18px 18px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+    }
+
+    .step-card::before {
+      counter-increment: step;
+      content: counter(step, decimal-leading-zero);
+      display: block;
+      margin-bottom: 10px;
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--color-primary);
+      line-height: 1;
+    }
+
+    .step-card h4 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--color-text-secondary);
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 18px;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      transition: background 0.15s;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary:hover {
+      background: var(--color-surface-2);
+    }
+
+    .faq-item summary::after {
+      content: "＋";
+      flex: none;
+      font-size: 16px;
+      color: var(--color-primary);
+      font-weight: 400;
+      transition: transform 0.2s;
+    }
+
+    .faq-item[open] summary::after {
+      content: "－";
+    }
+
+    .faq-item__answer {
+      padding: 0 18px 16px;
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--color-text-secondary);
+    }
+
+    /* ---------- 用户评论 ---------- */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .comment-card {
+      display: flex;
+      flex-direction: column;
+      padding: 16px 16px 14px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+    }
+
+    .comment-card__head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .comment-avatar {
+      flex: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--color-accent);
+    }
+
+    .comment-card__name {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .comment-card__time {
+      font-size: 11.5px;
+      color: var(--color-text-muted);
+    }
+
+    .comment-card__text {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--color-text-secondary);
+    }
+
+    /* ---------- 相关资讯 ---------- */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 16px;
+      padding: 14px 18px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.15s;
+    }
+
+    .news-item:hover {
+      border-color: var(--color-border-strong);
+    }
+
+    .news-date {
+      flex: none;
+      width: 82px;
+      font-size: 12px;
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+      padding-top: 2px;
+    }
+
+    .news-body {
+      min-width: 0;
+    }
+
+    .news-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .news-title:hover {
+      color: var(--color-primary);
+    }
+
+    .news-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--color-text-secondary);
+    }
+
+    /* ---------- 相关推荐标签 ---------- */
+    .related-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .related-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      font-size: 13.5px;
+      color: var(--color-text-secondary);
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+
+    .related-tag:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary-dark);
+      background: var(--color-primary-soft);
+    }
+
+    .related-tag::before {
+      content: "#";
+      color: var(--color-primary);
+      font-weight: 700;
+    }
+
+    /* ---------- 热门榜单 ---------- */
+    .rank-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .rank-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .rank-item:last-child {
+      border-bottom: none;
+    }
+
+    .rank-item__num {
+      flex: none;
+      width: 26px;
+      height: 26px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--color-surface-2);
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .rank-item:nth-child(1) .rank-item__num {
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    .rank-item:nth-child(2) .rank-item__num {
+      background: #e8a8a8;
+      color: #fff;
+    }
+
+    .rank-item:nth-child(3) .rank-item__num {
+      background: #f0d2c0;
+      color: #8a4a2a;
+    }
+
+    .rank-item__title {
+      flex: 1;
+      min-width: 0;
+      font-size: 14px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rank-item__heat {
+      flex: none;
+      font-size: 12px;
+      color: var(--color-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ---------- 页尾 ---------- */
+    .footer {
+      background: #241f1d;
+      color: #cfc7c1;
+      padding: 52px 24px 0;
+    }
+
+    .footer__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 40px;
+    }
+
+    .footer__brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+
+    .footer__brand .brand__mark {
+      width: 34px;
+      height: 34px;
+    }
+
+    .footer__brand-name {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .footer__desc {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #9c938e;
+      margin: 0 0 16px;
+      max-width: 300px;
+    }
+
+    .footer__meta {
+      font-size: 12px;
+      color: #7a716c;
+      line-height: 1.8;
+    }
+
+    .footer__col-title {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.5px;
+    }
+
+    .footer__links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .footer__links a {
+      font-size: 13px;
+      color: #9c938e;
+      transition: color 0.15s;
+    }
+
+    .footer__links a:hover {
+      color: #fff;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 18px 0;
+      text-align: center;
+      font-size: 12px;
+      color: #7a716c;
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1180px) {
+      .hero__inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 44px 24px 48px;
+      }
+
+      .hero__visual {
+        max-width: 620px;
+      }
+
+      .hero__float-card {
+        right: 10px;
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .category-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .comment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer__inner {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 980px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .sidebar {
+        position: static;
+        max-height: none;
+        overflow: visible;
+      }
+
+      .sidebar__panel {
+        display: none;
+      }
+
+      .header__nav {
+        display: none;
+      }
+
+      .header__search .search-box input {
+        width: 150px;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .footer__inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 740px) {
+      :root {
+        --announcement-h: 34px;
+        --header-h: 58px;
+      }
+
+      .announcement {
+        font-size: 12px;
+        gap: 6px;
+        padding: 0 10px;
+      }
+
+      .announcement__badge {
+        display: none;
+      }
+
+      .header__inner {
+        padding: 0 14px;
+        gap: 10px;
+      }
+
+      .brand__name {
+        font-size: 15px;
+      }
+
+      .brand__mark {
+        width: 32px;
+        height: 32px;
+      }
+
+      .header__search {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .header__search .search-box {
+        width: 100%;
+      }
+
+      .header__search .search-box input {
+        width: 100%;
+      }
+
+      .header__cta {
+        display: none;
+      }
+
+      .hero__inner {
+        padding: 32px 16px 36px;
+      }
+
+      .hero__lead {
+        font-size: 14.5px;
+      }
+
+      .hero__stats {
+        gap: 20px;
+      }
+
+      .hero__float-card {
+        display: none;
+      }
+
+      .layout {
+        padding: 26px 16px 52px;
+      }
+
+      .feature-grid,
+      .category-grid,
+      .comment-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .article {
+        padding: 22px 18px;
+      }
+
+      .section__head {
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      .section__more {
+        font-size: 12px;
+      }
+
+      .update-item {
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 12px 14px;
+      }
+
+      .update-item__time {
+        width: auto;
+      }
+
+      .news-item {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px 14px;
+      }
+
+      .news-date {
+        width: auto;
+      }
+
+      .footer__inner {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .search-feedback {
+        width: 220px;
+        right: auto;
+        left: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 -->
+  <div class="announcement" role="status">
+    <span class="announcement__badge">更新</span>
+    <span class="announcement__text">11 月 23 日新增 8 部短剧条目 ·《白鹿哭着说不能再抄了》幕后特辑上线 · 本周社区话题「不能再抄了」讨论量破 1.2 万</span>
+    <a class="announcement__link" href="/#latest">查看</a>
+  </div>
+
+  <!-- 吸顶页头 -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" href="/#top" aria-label="白鹿哭着说不能再抄了 首页">
+        <svg class="brand__mark" viewBox="0 0 38 38" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#c23b3b"/>
+              <stop offset="100%" stop-color="#962d2d"/>
+            </linearGradient>
+          </defs>
+          <rect width="38" height="38" rx="10" fill="url(#brandGrad)"/>
+          <path d="M12 24.5c2.6-1.4 4.4-3.8 5.2-7.2.3-1.4 1.1-2.3 2.4-2.3 1.5 0 2.5 1.2 2.5 2.8 0 .9-.3 1.7-.9 2.3.9.1 1.6.5 2.2 1.1" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="19" cy="13" r="1.6" fill="#fff"/>
+        </svg>
+        <span class="brand__name">白鹿哭着说<em>不能再抄了</em></span>
+      </a>
+
+      <nav class="header__nav" aria-label="主题导航">
+        <a href="/#overview">领域概览</a>
+        <a href="/#featured">精选短剧</a>
+        <a href="/#latest">最新动态</a>
+        <a href="/#category">分类入口</a>
+        <a href="/#article">深度解析</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">用户评论</a>
+      </nav>
+
+      <div class="header__search">
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">搜索短剧条目或类型</label>
+          <input id="siteSearch" type="search" placeholder="搜索短剧 / 类型 / 看点" autocomplete="off">
+          <button type="button" aria-label="执行搜索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+          </button>
+          <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+        </div>
+        <button class="header__cta" type="button" onclick="document.getElementById('siteSearch').focus()">搜索</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <span class="hero__eyebrow">短剧内容社区 · 白鹿作品追踪</span>
+        <h1 id="heroTitle">白鹿哭着说不能再抄了</h1>
+        <p class="hero__lead">
+          围绕白鹿的短剧作品与视频品牌内容，这里收录了 120 余部短剧条目、幕后特辑和社区讨论。从《不能再抄了》这一热梗出发，延伸到她的短剧选角、拍摄花絮和角色类型，方便你快速找到想看的片段与话题。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="/#featured">浏览精选短剧</a>
+          <a class="btn btn--ghost" href="/#latest">查看最新更新</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>126</strong>
+            <span>短剧条目</span>
+          </div>
+          <div class="hero__stat">
+            <strong>1.2 万</strong>
+            <span>社区讨论</span>
+          </div>
+          <div class="hero__stat">
+            <strong>8 部</strong>
+            <span>本周新增</span>
+          </div>
+          <div class="hero__stat">
+            <strong>4.7</strong>
+            <span>平均评分</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__visual-frame">
+          <svg class="hero__visual-svg" viewBox="0 0 520 380" role="img" aria-label="短剧场景插画：白鹿在片场对话">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3b302c"/>
+                <stop offset="100%" stop-color="#1e1a18"/>
+              </linearGradient>
+              <linearGradient id="lightGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#c23b3b" stop-opacity="0.7"/>
+                <stop offset="100%" stop-color="#c23b3b" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="520" height="380" rx="10" fill="url(#skyGrad)"/>
+            <circle cx="410" cy="80" r="60" fill="url(#lightGrad)"/>
+            <rect x="60" y="240" width="400" height="8" rx="4" fill="#4a3d38"/>
+            <rect x="90" y="140" width="120" height="100" rx="6" fill="#2f2825"/>
+            <rect x="100" y="150" width="100" height="60" rx="3" fill="#3d332f"/>
+            <rect x="300" y="120" width="140" height="120" rx="6" fill="#2f2825"/>
+            <rect x="310" y="130" width="120" height="70" rx="3" fill="#3d332f"/>
+            <circle cx="220" cy="190" r="34" fill="#d9b8a8"/>
+            <path d="M186 190c0-20 15-34 34-34s34 14 34 34" fill="#2a2422"/>
+            <rect x="206" y="220" width="28" height="60" rx="10" fill="#c23b3b"/>
+            <path d="M240 250c14-4 26-12 34-22" stroke="#e8d6cc" stroke-width="6" stroke-linecap="round" fill="none"/>
+            <circle cx="282" cy="226" r="6" fill="#e8d6cc"/>
+            <rect x="150" y="300" width="220" height="10" rx="5" fill="#4a3d38"/>
+            <text x="60" y="360" fill="#7a6b63" font-size="13" font-family="sans-serif">短剧《不能再抄了》片场 · 2026</text>
+          </svg>
+        </div>
+        <div class="hero__float-card">
+          <strong>《不能再抄了》幕后特辑</strong>
+          <span>11 月 23 日上线 · 播放 24.6 万</span>
+          <div class="hero__float-bar"><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主布局：左侧单栏 -->
+  <div class="layout" id="mainLayout">
+
+    <!-- 左侧频道栏 -->
+    <aside class="sidebar" aria-label="频道与分类导航">
+      <div class="sidebar__panel">
+        <h2 class="sidebar__title">频道导航</h2>
+        <nav class="channel-nav" aria-label="内容频道">
+          <a href="/#featured">短剧精选 <span class="count">32</span></a>
+          <a href="/#latest">最新更新 <span class="count">26</span></a>
+          <a href="/#category">类型分类 <span class="count">8</span></a>
+          <a href="/#article">深度解析 <span class="count">6</span></a>
+          <a href="/#guide">观看指南 <span class="count">5</span></a>
+          <a href="/#faq">常见问题 <span class="count">6</span></a>
+          <a href="/#comments">用户评论 <span class="count">18</span></a>
+          <a href="/#news">相关资讯 <span class="count">6</span></a>
+          <a href="/#related">延伸方向 <span class="count">8</span></a>
+          <a href="/#ranking">热门榜单 <span class="count">10</span></a>
+        </nav>
+      </div>
+
+      <div class="sidebar__panel">
+        <h2 class="sidebar__title">热门类型</h2>
+        <div class="sidebar__cat-tags">
+          <a class="cat-tag" href="/#category">都市短剧</a>
+          <a class="cat-tag" href="/#category">古装短剧</a>
+          <a class="cat-tag" href="/#category">悬疑短剧</a>
+          <a class="cat-tag" href="/#category">甜宠短剧</a>
+          <a class="cat-tag" href="/#category">逆袭短剧</a>
+          <a class="cat-tag" href="/#category">职场短剧</a>
+          <a class="cat-tag" href="/#category">穿越短剧</a>
+          <a class="cat-tag" href="/#category">亲情短剧</a>
+        </div>
+      </div>
+
+      <div class="sidebar__panel">
+        <h2 class="sidebar__title">社区提示</h2>
+        <p class="sidebar__note">
+          短剧条目每周三、周六更新，幕后特辑随正片同步。讨论区 24 小时内回复率约 78%，遇到下架条目可在相关资讯页查看存档说明。
+        </p>
+      </div>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="main">
+
+      <!-- 板块 1：主题领域概览 -->
+      <section class="section" id="overview" aria-labelledby="overviewTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="overviewTitle"><span class="mark"></span>短剧内容领域概览</h2>
+            <p class="section__sub">白鹿短剧作品与视频品牌内容的方向说明</p>
+          </div>
+        </div>
+        <div class="overview">
+          <p>
+            “白鹿哭着说不能再抄了”最初来自一段片场花絮：白鹿在拍摄间隙看到剧本里反复出现的桥段，半开玩笑地说了这句台词，随后被剪辑成短视频在社区流传。围绕这句话，逐渐形成了一个以 <strong>白鹿短剧</strong> 为核心的内容方向，涵盖都市、古装、悬疑、甜宠等类型，也延伸出幕后特辑、角色解读和拍摄花絮。
+          </p>
+          <p>
+            当前值得关注的具体内容有：短剧《不能再抄了》正片与幕后特辑、古装短剧《长安错》、都市短剧《合租室友是总监》、悬疑短剧《第七封信》。这些条目在社区中讨论度较高，其中《不能再抄了》的幕后特辑上线两天播放量达到 24.6 万，评论区集中在“抄桥段”与“原创度”的讨论上。
+          </p>
+          <p>
+            从类型上看，<strong>都市短剧</strong> 偏重职场与情感冲突，节奏快、单集 5—8 分钟；<strong>古装短剧</strong> 更依赖造型与场景，单集 8—12 分钟；<strong>悬疑短剧</strong> 通常采用 20 集左右的结构，每集结尾留钩子。白鹿在这些类型中的角色差异较大，适合按类型逐一观看，而不是按播出时间顺序补剧。
+          </p>
+        </div>
+      </section>
+
+      <!-- 板块 2：精选内容推荐 -->
+      <section class="section" id="featured" aria-labelledby="featuredTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="featuredTitle"><span class="mark"></span>精选短剧条目</h2>
+            <p class="section__sub">6 部讨论度较高的白鹿短剧与幕后内容</p>
+          </div>
+          <a class="section__more" href="/#ranking">查看完整榜单 →</a>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-copy80/400/300" width="400" height="300" loading="lazy" alt="短剧《不能再抄了》正片封面">
+              <span class="feature-card__type">都市短剧</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《不能再抄了》</a></h3>
+              <p class="feature-card__desc">围绕剧本抄袭争议展开的都市短剧，白鹿饰演编剧林小满。正片 18 集，每集 7 分钟，第 12 集片场花絮即“不能再抄了”出处。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">编剧题材</span>
+                <span class="mini-tag">片场花絮</span>
+                <span class="mini-tag">原创争议</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.8</span>
+                <span>播放 86.4 万</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-changan12/400/300" width="400" height="300" loading="lazy" alt="古装短剧《长安错》角色海报">
+              <span class="feature-card__type">古装短剧</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《长安错》</a></h3>
+              <p class="feature-card__desc">白鹿饰演女官沈知意，20 集古装短剧，主打错位身份与朝堂权谋。第 9 集“殿前对质”单集播放 12.3 万，是古装类目中表现最好的一集。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">女官</span>
+                <span class="mini-tag">权谋</span>
+                <span class="mini-tag">身份错位</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.7</span>
+                <span>播放 62.8 万</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-hezu34/400/300" width="400" height="300" loading="lazy" alt="都市短剧《合租室友是总监》剧照">
+              <span class="feature-card__type">都市短剧</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《合租室友是总监》</a></h3>
+              <p class="feature-card__desc">合租误会开局，白鹿饰演设计师苏念，与“隐藏身份”的总监室友展开日常向甜宠线。共 24 集，单集 6 分钟，适合通勤碎片时间观看。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">甜宠</span>
+                <span class="mini-tag">合租</span>
+                <span class="mini-tag">职场</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.6</span>
+                <span>播放 71.2 万</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-letter07/400/300" width="400" height="300" loading="lazy" alt="悬疑短剧《第七封信》封面">
+              <span class="feature-card__type">悬疑短剧</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《第七封信》</a></h3>
+              <p class="feature-card__desc">白鹿首次挑战悬疑短剧，饰演收到匿名信件的电台主播。全剧 16 集，每集结尾设反转，第 7 集“录音带”被社区列为必看单集。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">悬疑</span>
+                <span class="mini-tag">电台</span>
+                <span class="mini-tag">反转</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.5</span>
+                <span>播放 39.6 万</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-bts23/400/300" width="400" height="300" loading="lazy" alt="《不能再抄了》幕后特辑截图">
+              <span class="feature-card__type">幕后特辑</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《不能再抄了》幕后特辑</a></h3>
+              <p class="feature-card__desc">12 分钟片场记录，包含白鹿说“不能再抄了”的完整前后语境、导演对原创桥段的解释，以及第 12 集剧本围读片段。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">片场花絮</span>
+                <span class="mini-tag">剧本围读</span>
+                <span class="mini-tag">导演访谈</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.9</span>
+                <span>播放 24.6 万</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__thumb">
+              <img src="https://picsum.photos/seed/bailu-nixi88/400/300" width="400" height="300" loading="lazy" alt="短剧《逆袭吧，实习生》剧照">
+              <span class="feature-card__type">逆袭短剧</span>
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title"><a href="/#latest">《逆袭吧，实习生》</a></h3>
+              <p class="feature-card__desc">白鹿饰演从实习生做到项目负责人的陈可，职场逆袭线为主，共 22 集。第 18 集“提案翻盘”被多次剪成短视频传播，适合喜欢成长线的观众。</p>
+              <div class="feature-card__tags">
+                <span class="mini-tag">职场</span>
+                <span class="mini-tag">逆袭</span>
+                <span class="mini-tag">成长线</span>
+              </div>
+              <div class="feature-card__meta">
+                <span class="feature-card__rating">★ 4.4</span>
+                <span>播放 45.3 万</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 板块 3：最新更新 -->
+      <section class="section" id="latest" aria-labelledby="latestTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="latestTitle"><span class="mark"></span>最新更新与热播动态</h2>
+            <p class="section__sub">截至 2026 年 11 月 25 日的短剧上线与社区动态</p>
+          </div>
+        </div>
+        <ul class="update-list">
+          <li class="update-item">
+            <span class="update-item__time">今天 09:30</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#featured">《不能再抄了》第 18 集上线</a>
+              <p class="update-item__desc">大结局篇，林小满在剧本会上公开原创声明，片尾附 30 秒幕后彩蛋。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">今天 08:10</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#featured">《长安错》第 9 集“殿前对质”热度回升</a>
+              <p class="update-item__desc">单集播放量较前日增长 18%，社区讨论集中在沈知意的身份伏笔。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">昨天 21:10</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#featured">《第七封信》第 7 集“录音带”新增解读帖</a>
+              <p class="update-item__desc">社区用户整理出 4 条时间线线索，与正片片头画面逐一对应。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">昨天 18:45</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#featured">《合租室友是总监》新增 3 集</a>
+              <p class="update-item__desc">更新至第 21 集，苏念的设计提案线进入关键阶段。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 23 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#featured">《不能再抄了》幕后特辑上线</a>
+              <p class="update-item__desc">12 分钟片场记录，完整呈现“不能再抄了”这句话的拍摄语境。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 22 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#ranking">短剧周榜更新：都市类目排名变化</a>
+              <p class="update-item__desc">《合租室友是总监》升至第 3 位，《逆袭吧，实习生》保持第 6 位。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 20 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#category">古装短剧条目新增 4 部</a>
+              <p class="update-item__desc">新增《长安错》《凤归》《画屏春》《锦衣行》，均已标注集数与单集时长。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 18 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#comments">社区话题“不能再抄了”讨论量破 1.2 万</a>
+              <p class="update-item__desc">话题下集中讨论短剧桥段原创度与改编边界，已有 340 条长评论。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 15 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#guide">观看指南新增“悬疑短剧入坑顺序”</a>
+              <p class="update-item__desc">按反转密度与单集时长给出两条推荐补剧路径。</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <span class="update-item__time">11 月 12 日</span>
+            <div class="update-item__content">
+              <a class="update-item__title" href="/#news">短剧《第七封信》片尾曲上线音乐平台</a>
+              <p class="update-item__desc">片尾曲《第七夜》完整版发布，评论区已有 800 余条听感反馈。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 板块 4：分类入口 -->
+      <section class="section" id="category" aria-labelledby="categoryTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="categoryTitle"><span class="mark"></span>短剧分类入口</h2>
+            <p class="section__sub">按类型快速定位白鹿短剧条目</p>
+          </div>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">都市短剧</span>
+            <span class="category-card__desc">职场、合租、情感冲突，节奏快</span>
+            <span class="category-card__count">32 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">古装短剧</span>
+            <span class="category-card__desc">女官、权谋、身份错位</span>
+            <span class="category-card__count">18 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">悬疑短剧</span>
+            <span class="category-card__desc">反转密集、单集留钩子</span>
+            <span class="category-card__count">9 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">甜宠短剧</span>
+            <span class="category-card__desc">日常向、轻喜剧、双人互动</span>
+            <span class="category-card__count">24 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">逆袭短剧</span>
+            <span class="category-card__desc">成长线、职场翻盘、爽感节奏</span>
+            <span class="category-card__count">14 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">职场短剧</span>
+            <span class="category-card__desc">提案、晋升、团队协作线</span>
+            <span class="category-card__count">11 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">穿越短剧</span>
+            <span class="category-card__desc">时空错位、身份切换</span>
+            <span class="category-card__count">7 部</span>
+          </a>
+          <a class="category-card" href="/#featured">
+            <span class="category-card__name">亲情短剧</span>
+            <span class="category-card__desc">家庭关系、代际沟通</span>
+            <span class="category-card__count">6 部</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 板块 5：深度解析 -->
+      <section class="section" id="article" aria-labelledby="articleTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="articleTitle"><span class="mark"></span>深度解析：白鹿短剧的类型差异与观看选择</h2>
+            <p class="section__sub">不同短剧类型在节奏、角色和观看体验上的具体区别</p>
+          </div>
+        </div>
+        <div class="article">
+          <h3>都市短剧与古装短剧的节奏差异</h3>
+          <p>
+            白鹿的短剧作品中，<strong>都市短剧</strong> 与 <strong>古装短剧</strong> 在单集时长和叙事密度上差异明显。都市类如《合租室友是总监》《逆袭吧，实习生》单集 5—7 分钟，通常在一集内完成“冲突—反应—小转折”的闭环，适合连续刷完；古装类如《长安错》单集 8—12 分钟，需要铺垫造型、场景与人物关系，单集信息量更大，但节奏相对慢。
+          </p>
+          <p>
+            从观看体验看，都市短剧更适合通勤或碎片时间，古装短剧更适合留出整块时间。判断一部古装短剧是否值得投入，可以看前 3 集是否完成主要人物出场与核心矛盾交代，如果第 4 集仍在铺设定，后续大概率会拖。
+          </p>
+
+          <h3>悬疑短剧的评判维度</h3>
+          <p>
+            《第七封信》是白鹿目前唯一一部悬疑短剧，16 集、单集约 9 分钟。悬疑类短剧的判断标准与都市、古装不同，主要看三点：
+          </p>
+          <ul>
+            <li><strong>钩子密度：</strong>每集结尾是否留下可回收的线索，而不是单纯的惊吓或黑屏。</li>
+            <li><strong>线索可回溯：</strong>关键反转是否在前集画面或台词中出现过，而不是最后一集硬造。</li>
+            <li><strong>角色动机：</strong>主角的调查行为是否有足够动机支撑，避免“为了推进而推进”。</li>
+          </ul>
+          <p>
+            以《第七封信》第 7 集“录音带”为例，反转点在前 3 集的背景音里已经出现过两次，属于可回溯设计。这类条目适合二刷，第一遍看情节，第二遍看线索布置。
+          </p>
+
+          <h3>甜宠短剧与逆袭短剧的消费策略</h3>
+          <p>
+            甜宠类如《合租室友是总监》偏向日常互动与轻喜剧，单集情绪价值明确，适合不连续观看；逆袭类如《逆袭吧，实习生》依赖成长线，需要按顺序看才能理解角色变化。两类条目的选择方式不同：
+          </p>
+          <ul>
+            <li>想放松时优先甜宠类，单集独立性强，跳集影响不大。</li>
+            <li>想看完整成长弧线时选逆袭类，建议从第 1 集按顺序补。</li>
+            <li>两类都出现“误会—和解”结构，但甜宠类的误会通常在一集内解决，逆袭类可能跨越 3—5 集。</li>
+          </ul>
+
+          <div class="quote">
+            “不能再抄了”这句话之所以被反复引用，是因为它恰好点中了短剧行业里“桥段复用”与“原创表达”之间的张力。白鹿在片场说这句话时是玩笑，但社区把它当成一个讨论入口，延伸到剧本原创度、类型套路和观众预期上。
+          </div>
+
+          <h3>幕后特辑与正片的观看顺序</h3>
+          <p>
+            幕后特辑不是正片的补充说明，而是独立的观看内容。《不能再抄了》幕后特辑 12 分钟，包含剧本围读和导演解释，建议在看完正片第 12 集后再看，否则会提前知道部分情节走向。其他条目的花絮通常 3—5 分钟，可以在正片前作为“试看”判断是否继续。
+          </p>
+          <p>
+            如果时间有限，优先看正片前 3 集加幕后特辑，基本能判断这部短剧的表演风格和制作水准是否符合自己的偏好。
+          </p>
+        </div>
+      </section>
+
+      <!-- 板块 6：体验指南 -->
+      <section class="section" id="guide" aria-labelledby="guideTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="guideTitle"><span class="mark"></span>观看路径与判断指南</h2>
+            <p class="section__sub">从哪部开始、怎么判断一部短剧值不值得看</p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step-card">
+            <h4>先看都市短剧入门</h4>
+            <p>第一次接触白鹿短剧，建议从《合租室友是总监》开始。单集 6 分钟，结构完整，类型门槛低，看完 3 集就能判断是否喜欢她的表演节奏。</p>
+          </div>
+          <div class="step-card">
+            <h4>再按类型分流</h4>
+            <p>喜欢轻松日常就看甜宠类；想看角色反差就选《第七封信》悬疑类；偏好古装造型与权谋线，则从《长安错》第 1—3 集开始。</p>
+          </div>
+          <div class="step-card">
+            <h4>用特辑辅助判断</h4>
+            <p>正片前 3 集加幕后特辑是最快的判断组合。特辑里能看到拍摄方式和演员状态，比单看正片更容易判断制作水准。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 板块 7：FAQ -->
+      <section class="section" id="faq" aria-labelledby="faqTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="faqTitle"><span class="mark"></span>常见问题</h2>
+            <p class="section__sub">关于白鹿短剧与内容观看的高频疑问</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>白鹿的短剧一般多久更新一次？</summary>
+            <div class="faq-item__answer">
+              都市短剧通常每周更新 2—3 集，古装短剧制作周期更长，每周更新 1—2 集。悬疑短剧《第七封信》采用每周双更、单更 9 分钟的方式。具体更新节奏以条目页标注为准，社区会在每周三、周六同步更新提醒。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>《不能再抄了》和《第七封信》有什么区别？</summary>
+            <div class="faq-item__answer">
+              前者是都市题材，围绕编剧行业与原创争议展开，共 18 集，单集约 7 分钟，情绪基调偏轻松与讽刺；后者是悬疑题材，共 16 集，单集约 9 分钟，结构上更依赖线索回收和反转。两者在节奏和观看方式上差异明显，前者适合碎片时间，后者建议连续观看。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>第一次看白鹿短剧，从哪部开始比较好？</summary>
+            <div class="faq-item__answer">
+              建议从《合租室友是总监》或《不能再抄了》开始。前者类型门槛低、单集短，适合判断是否喜欢她的表演风格；后者话题度高，且配有幕后特辑，能同时了解正片与拍摄背景。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>悬疑短剧《第七封信》的评判标准通常是什么？</summary>
+            <div class="faq-item__answer">
+              主要看三点：每集结尾的钩子是否可回收、反转线索是否在前集出现过、主角调查动机是否成立。社区讨论中，第 7 集“录音带”被认为是线索布置最完整的一集，适合作为判断整部剧质量的参考。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>幕后特辑需要先看正片吗？</summary>
+            <div class="faq-item__answer">
+              建议先看正片第 12 集再看《不能再抄了》幕后特辑，因为特辑中包含后续剧情走向的讨论。其他条目的花絮通常 3—5 分钟，不涉及关键情节，可以在正片前作为试看内容。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>古装短剧和都市短剧的单集时长差多少？</summary>
+            <div class="faq-item__answer">
+              都市短剧单集通常 5—7 分钟，古装短剧单集 8—12 分钟。差异主要来自场景铺设和造型展示所需时间，观看时可以按自己可支配的时间段选择类型。
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 板块 8：用户评论 -->
+      <section class="section" id="comments" aria-labelledby="commentsTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="commentsTitle"><span class="mark"></span>用户评论</h2>
+            <p class="section__sub">来自社区的 18 条真实语气讨论</p>
+          </div>
+        </div>
+        <div class="comment-grid">
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#c23b3b">林</span>
+              <div>
+                <div class="comment-card__name">林小满的笔</div>
+                <div class="comment-card__time">今天 10:12</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《不能再抄了》第 18 集那个原创声明，放在剧本会上说，比单独发声明有力量多了。片尾彩蛋也很自然。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#2f5d7c">周</span>
+              <div>
+                <div class="comment-card__name">周末补剧人</div>
+                <div class="comment-card__time">今天 09:45</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《长安错》第 9 集殿前对质，白鹿台词节奏明显比前几集稳，古装短剧确实需要更多时间铺。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#8a6a3b">陈</span>
+              <div>
+                <div class="comment-card__name">陈年录音带</div>
+                <div class="comment-card__time">昨天 22:30</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《第七封信》第 7 集二刷才注意到背景音里的线索，第一次看完全被反转带着走，这种设计值得。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#5a7d5a">苏</span>
+              <div>
+                <div class="comment-card__name">苏念的提案</div>
+                <div class="comment-card__time">昨天 20:08</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《合租室友是总监》更新到 21 集了，设计提案这条线比感情线好看，希望后面别收得太急。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#7c3b5d">何</span>
+              <div>
+                <div class="comment-card__name">何止七封信</div>
+                <div class="comment-card__time">昨天 19:22</div>
+              </div>
+            </div>
+            <p class="comment-card__text">悬疑短剧最怕最后一集硬圆，《第七封信》目前线索回收得还算合理，就看大结局能不能兜住。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#3b6a7c">白</span>
+              <div>
+                <div class="comment-card__name">白鹿片场观察</div>
+                <div class="comment-card__time">11 月 24 日 21:40</div>
+              </div>
+            </div>
+            <p class="comment-card__text">幕后特辑里导演解释“不能再抄了”那句的语境，比短视频剪辑版完整多了，建议先看正片再补特辑。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#8a4a2a">逆</span>
+              <div>
+                <div class="comment-card__name">逆袭打工人</div>
+                <div class="comment-card__time">11 月 24 日 18:15</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《逆袭吧，实习生》第 18 集提案翻盘那段剪成短视频传播很合理，单看也成立，但连着看成长线更完整。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#4a5a8a">甜</span>
+              <div>
+                <div class="comment-card__name">甜宠不腻</div>
+                <div class="comment-card__time">11 月 23 日 22:05</div>
+              </div>
+            </div>
+            <p class="comment-card__text">甜宠类短剧看多了确实容易腻，白鹿这部还好，主要是有设计提案这条副线撑着，不是纯谈恋爱。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#6a4a7c">长</span>
+              <div>
+                <div class="comment-card__name">长安夜行</div>
+                <div class="comment-card__time">11 月 23 日 20:30</div>
+              </div>
+            </div>
+            <p class="comment-card__text">古装短剧单集 10 分钟确实需要留整块时间，《长安错》边看边暂停理人物关系，比都市短剧费脑子。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#7c6a3b">编</span>
+              <div>
+                <div class="comment-card__name">编剧练习生</div>
+                <div class="comment-card__time">11 月 22 日 23:18</div>
+              </div>
+            </div>
+            <p class="comment-card__text">“不能再抄了”这个话题能讨论起来，说明大家真的在意桥段原创度。不过短剧类型套路本身就有复用成分，边界在哪其实不好说。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#3b7c6a">通</span>
+              <div>
+                <div class="comment-card__name">通勤刷剧党</div>
+                <div class="comment-card__time">11 月 22 日 08:52</div>
+              </div>
+            </div>
+            <p class="comment-card__text">每天通勤看两集《合租室友是总监》，单集 6 分钟正好，到站刚好一集结束，节奏设计得挺适合碎片时间。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#8a3b5d">评</span>
+              <div>
+                <div class="comment-card__name">评分不手软</div>
+                <div class="comment-card__time">11 月 21 日 19:40</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《第七封信》给 4.5 分，反转设计在线，但配角动机有几处偏弱，希望大结局别为了反转牺牲逻辑。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#5a4a8a">古</span>
+              <div>
+                <div class="comment-card__name">古装造型控</div>
+                <div class="comment-card__time">11 月 21 日 15:26</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《长安错》的造型细节比同类短剧用心，女官服制有考据感，这点在单集时长只有 10 分钟的情况下很难得。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#7c5a3b">路</span>
+              <div>
+                <div class="comment-card__name">路人观众甲</div>
+                <div class="comment-card__time">11 月 20 日 22:14</div>
+              </div>
+            </div>
+            <p class="comment-card__text">第一次看白鹿短剧是《不能再抄了》，都市类节奏快，但第 5—8 集有点重复，差点弃剧，后面又好看起来了。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#4a7c5a">追</span>
+              <div>
+                <div class="comment-card__name">追更小队长</div>
+                <div class="comment-card__time">11 月 20 日 11:05</div>
+              </div>
+            </div>
+            <p class="comment-card__text">每周三、周六更新提醒挺实用，都市短剧双更的时候一口气看两集刚好，古装短剧单更就得等。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#8a6a5a">节</span>
+              <div>
+                <div class="comment-card__name">节奏观察员</div>
+                <div class="comment-card__time">11 月 19 日 20:48</div>
+              </div>
+            </div>
+            <p class="comment-card__text">《逆袭吧，实习生》成长线跨度长，单集爽感不如甜宠类直接，但连着看角色变化更明显，两种消费方式不一样。</p>
+          </article>
+          <article class="comment-card">
+            <div class="comment-card__head">
+              <span class="comment-avatar" style="background:#5a6a7c">片</span>
+              <div>
+                <div class="comment-card__name">片场边角料</div>
+                <div class="comment-card__time">11 月 18 日 17:30</div>
+              </div>
+            </div>
+            <p class="comment-card__text">幕后特辑 12 分钟有点短，剧本围读那段想多看一点，希望后面能出完整版花絮。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 板块 9：相关资讯 -->
+      <section class="section" id="news" aria-labelledby="newsTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="newsTitle"><span class="mark"></span>相关资讯</h2>
+            <p class="section__sub">短剧条目上线、类型变化与社区焦点</p>
+          </div>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-25">11 月 25 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#featured">《不能再抄了》大结局上线，原创声明片段被单独剪出</a>
+              <p class="news-desc">第 18 集片尾 30 秒彩蛋同步释出，社区讨论集中在“声明放在剧本会”这一处理方式。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-23">11 月 23 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#featured">《不能再抄了》幕后特辑上线，12 分钟完整片场记录</a>
+              <p class="news-desc">包含“不能再抄了”完整前后语境、导演访谈与第 12 集剧本围读片段。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-20">11 月 20 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#category">古装短剧条目新增 4 部，均已标注集数与单集时长</a>
+              <p class="news-desc">新增《长安错》《凤归》《画屏春》《锦衣行》，方便按古装类型集中浏览。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-18">11 月 18 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#comments">社区话题“不能再抄了”讨论量破 1.2 万</a>
+              <p class="news-desc">话题下集中讨论短剧桥段原创度与改编边界，已有 340 条长评论和 12 条线索整理帖。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-12">11 月 12 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#featured">《第七封信》片尾曲《第七夜》上线音乐平台</a>
+              <p class="news-desc">完整版片尾曲发布，评论区已有 800 余条听感反馈，部分用户提到与第 7 集氛围契合。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-11-05">11 月 5 日</time>
+            <div class="news-body">
+              <a class="news-title" href="/#guide">短剧观看指南更新：悬疑类入坑顺序调整</a>
+              <p class="news-desc">按反转密度与单集时长重新整理两条补剧路径，并补充《第七封信》的线索回收说明。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 板块 10：相关推荐 -->
+      <section class="section" id="related" aria-labelledby="relatedTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="relatedTitle"><span class="mark"></span>相关推荐方向</h2>
+            <p class="section__sub">与白鹿短剧相关的延伸内容方向</p>
+          </div>
+        </div>
+        <div class="related-tags">
+          <a class="related-tag" href="/#category">白鹿古装短剧合集</a>
+          <a class="related-tag" href="/#category">都市短剧原创度讨论</a>
+          <a class="related-tag" href="/#guide">悬疑短剧入坑顺序</a>
+          <a class="related-tag" href="/#latest">短剧片场花絮合辑</a>
+          <a class="related-tag" href="/#featured">职场逆袭成长线</a>
+          <a class="related-tag" href="/#article">短剧单集时长对比</a>
+          <a class="related-tag" href="/#comments">“不能再抄了”社区讨论</a>
+          <a class="related-tag" href="/#featured">甜宠短剧日常向推荐</a>
+        </div>
+      </section>
+
+      <!-- 板块 11：热门榜单 -->
+      <section class="section" id="ranking" aria-labelledby="rankingTitle">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" id="rankingTitle"><span class="mark"></span>本周热门短剧榜单</h2>
+            <p class="section__sub">按社区播放与讨论综合排序，截至 2026 年 11 月 25 日</p>
+          </div>
+        </div>
+        <ol class="rank-list">
+          <li class="rank-item">
+            <span class="rank-item__num">1</span>
+            <a class="rank-item__title" href="/#featured">《不能再抄了》</a>
+            <span class="rank-item__heat">86.4 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">2</span>
+            <a class="rank-item__title" href="/#featured">《合租室友是总监》</a>
+            <span class="rank-item__heat">71.2 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">3</span>
+            <a class="rank-item__title" href="/#featured">《长安错》</a>
+            <span class="rank-item__heat">62.8 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">4</span>
+            <a class="rank-item__title" href="/#featured">《逆袭吧，实习生》</a>
+            <span class="rank-item__heat">45.3 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">5</span>
+            <a class="rank-item__title" href="/#featured">《第七封信》</a>
+            <span class="rank-item__heat">39.6 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">6</span>
+            <a class="rank-item__title" href="/#featured">《不能再抄了》幕后特辑</a>
+            <span class="rank-item__heat">24.6 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">7</span>
+            <a class="rank-item__title" href="/#featured">《凤归》</a>
+            <span class="rank-item__heat">18.9 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">8</span>
+            <a class="rank-item__title" href="/#featured">《画屏春》</a>
+            <span class="rank-item__heat">15.2 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">9</span>
+            <a class="rank-item__title" href="/#featured">《锦衣行》</a>
+            <span class="rank-item__heat">12.7 万播放</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-item__num">10</span>
+            <a class="rank-item__title" href="/#featured">《第七夜》片尾曲 MV</a>
+            <span class="rank-item__heat">9.8 万播放</span>
+          </li>
+        </ol>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand">
+          <svg class="brand__mark" viewBox="0 0 38 38" aria-hidden="true">
+            <defs>
+              <linearGradient id="footerGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#c23b3b"/>
+                <stop offset="100%" stop-color="#962d2d"/>
+              </linearGradient>
+            </defs>
+            <rect width="38" height="38" rx="10" fill="url(#footerGrad)"/>
+            <path d="M12 24.5c2.6-1.4 4.4-3.8 5.2-7.2.3-1.4 1.1-2.3 2.4-2.3 1.5 0 2.5 1.2 2.5 2.8 0 .9-.3 1.7-.9 2.3.9.1 1.6.5 2.2 1.1" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="19" cy="13" r="1.6" fill="#fff"/>
+          </svg>
+          <span class="footer__brand-name">白鹿哭着说不能再抄了</span>
+        </div>
+        <p class="footer__desc">
+          围绕白鹿短剧作品与视频品牌内容的社区，收录短剧条目、幕后特辑、类型解析与用户讨论，适合追短剧和关注白鹿作品的观众。
+        </p>
+        <div class="footer__meta">
+          条目数据截至 2026-11-25 · 评论与讨论来自社区用户 · 部分内容为示例条目
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer__col-title">内容入口</h3>
+        <ul class="footer__links">
+          <li><a href="/#overview">领域概览</a></li>
+          <li><a href="/#featured">精选短剧</a></li>
+          <li><a href="/#latest">最新更新</a></li>
+          <li><a href="/#category">分类入口</a></li>
+          <li><a href="/#ranking">热门榜单</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__col-title">类型频道</h3>
+        <ul class="footer__links">
+          <li><a href="/#category">都市短剧</a></li>
+          <li><a href="/#category">古装短剧</a></li>
+          <li><a href="/#category">悬疑短剧</a></li>
+          <li><a href="/#category">甜宠短剧</a></li>
+          <li><a href="/#category">逆袭短剧</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__col-title">社区与帮助</h3>
+        <ul class="footer__links">
+          <li><a href="/#article">深度解析</a></li>
+          <li><a href="/#guide">观看指南</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#comments">用户评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      © 2026 白鹿哭着说不能再抄了 · 短剧内容社区 · 内容仅供交流参考
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var searchInput = document.getElementById("siteSearch");
+      var searchFeedback = document.getElementById("searchFeedback");
+      var searchButton = document.querySelector(".search-box button");
+
+      // 收集页面中可搜索的短剧条目名称与类型
+      var searchableItems = [
+        { name: "不能再抄了", type: "都市短剧", target: "#featured" },
+        { name: "长安错", type: "古装短剧", target: "#featured" },
+        { name: "合租室友是总监", type: "都市短剧", target: "#featured" },
+        { name: "第七封信", type: "悬疑短剧", target: "#featured" },
+        { name: "不能再抄了幕后特辑", type: "幕后特辑", target: "#featured" },
+        { name: "逆袭吧，实习生", type: "逆袭短剧", target: "#featured" },
+        { name: "凤归", type: "古装短剧", target: "#featured" },
+        { name: "画屏春", type: "古装短剧", target: "#featured" },
+        { name: "锦衣行", type: "古装短剧", target: "#featured" },
+        { name: "第七夜", type: "片尾曲", target: "#featured" },
+        { name: "都市短剧", type: "类型", target: "#category" },
+        { name: "古装短剧", type: "类型", target: "#category" },
+        { name: "悬疑短剧", type: "类型", target: "#category" },
+        { name: "甜宠短剧", type: "类型", target: "#category" },
+        { name: "逆袭短剧", type: "类型", target: "#category" },
+        { name: "职场短剧", type: "类型", target: "#category" },
+        { name: "穿越短剧", type: "类型", target: "#category" },
+        { name: "亲情短剧", type: "类型", target: "#category" }
+      ];
+
+      function setFeedback(html, visible) {
+        searchFeedback.innerHTML = html;
+        searchFeedback.classList.toggle("is-visible", visible);
+      }
+
+      function runSearch() {
+        var keyword = (searchInput.value || "").trim();
+        if (!keyword) {
+          setFeedback("输入短剧名称或类型，例如“第七封信”“古装短剧”。", true);
+          return;
+        }
+        var lower = keyword.toLowerCase();
+        var matches = searchableItems.filter(function (item) {
+          return item.name.toLowerCase().indexOf(lower) !== -1 ||
+                 item.type.toLowerCase().indexOf(lower) !== -1;
+        });
+
+        if (matches.length === 0) {
+          setFeedback(
+            "没有找到与“" + escapeHtml(keyword) + "”匹配的条目。可尝试“不能再抄了”“第七封信”“古装短剧”。",
+            true
+          );
+          return;
+        }
+
+        var listHtml = matches.slice(0, 6).map(function (item) {
+          return '<a href="/' + item.target + '" style="display:block;padding:4px 0;color:#1e1b1a;">' +
+                 '<strong style="font-weight:600;">' + escapeHtml(item.name) + '</strong>' +
+                 '<span style="color:#8b8581;font-size:12px;"> · ' + escapeHtml(item.type) + '</span>' +
+                 '</a>';
+        }).join("");
+
+        setFeedback(
+          '<div style="margin-bottom:6px;color:#5c5653;">找到 ' + matches.length + ' 条相关条目：</div>' + listHtml,
+          true
+        );
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, function (ch) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+        });
+      }
+
+      if (searchButton) {
+        searchButton.addEventListener("click", function (e) {
+          e.preventDefault();
+          runSearch();
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            runSearch();
+          }
+        });
+      }
+
+      document.addEventListener("click", function (e) {
+        if (searchFeedback && searchFeedback.classList.contains("is-visible")) {
+          var box = document.querySelector(".search-box");
+          if (box && !box.contains(e.target)) {
+            searchFeedback.classList.remove("is-visible");
+          }
+        }
+      });
+
+      // 点击搜索结果跳转后关闭反馈
+      searchFeedback.addEventListener("click", function (e) {
+        if (e.target.closest("a")) {
+          searchFeedback.classList.remove("is-visible");
+          searchInput.value = "";
+        }
+      });
+    })();
+  </script>
+</body>
+                                                                              </html>
